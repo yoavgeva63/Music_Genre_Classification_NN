@@ -1,0 +1,15 @@
+# Ignore the virtual environment (Thousands of files)
+venv/
+env/
+
+# Ignore the dataset (Too large for GitHub)
+data/
+submission_data/
+
+# Ignore compiled Python files (Junk files)
+__pycache__/
+*.pyc
+
+# Ignore OS system files
+.DS_Store
+Thumbs.db
